@@ -1,0 +1,9 @@
+get_user:
+  user_id: 1
+  expected_status: 200
+  expected_name: "Leanne Graham"
+  expected_email: "Sincere@april.biz"
+
+list_users:
+  expected_status: 200
+  minimum_count: 1

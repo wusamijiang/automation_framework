@@ -1,0 +1,5 @@
+valid_user:
+  path: "/login"
+  username: "tomsmith"
+  password: "SuperSecretPassword!"
+  expected_message: "You logged into a secure area!"

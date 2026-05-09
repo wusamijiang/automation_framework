@@ -1,0 +1,22 @@
+env: test
+
+dev:
+  base_url: "https://the-internet.herokuapp.com"
+  api_base_url: "https://jsonplaceholder.typicode.com"
+  browser: "chrome"
+  headless: false
+  timeout: 10
+
+test:
+  base_url: "https://the-internet.herokuapp.com"
+  api_base_url: "https://jsonplaceholder.typicode.com"
+  browser: "chrome"
+  headless: false
+  timeout: 10
+
+prod:
+  base_url: "https://the-internet.herokuapp.com"
+  api_base_url: "https://jsonplaceholder.typicode.com"
+  browser: "chrome"
+  headless: true
+  timeout: 10
